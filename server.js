@@ -5,6 +5,7 @@ const fs = require('fs');
 const scheduler = require('./services/scheduler');
 const { runUpdate } = require('./services/updater');
 const { getFixtures } = require('./services/fetcher');
+const { startSocialScheduler, triggerPost } = require('./services/social');
 
 // 30-minute fixtures cache
 let fixturesCache = { data: null, fetchedAt: 0 };
@@ -174,6 +175,15 @@ app.get('/api/status', (req, res) => {
 });
 
 scheduler.start();
+startSocialScheduler();
+
+// POST /api/social/post?type=weeklyReminder — manual trigger for any post template
+app.post('/api/social/post', async (req, res) => {
+  const { type, a, b, c } = req.query;
+  if (!type) return res.status(400).json({ error: 'type required' });
+  const result = await triggerPost(type, { a, b, c });
+  res.json(result);
+});
 
 app.listen(PORT, () => {
   console.log(`Ref Report running at http://localhost:${PORT}`);
