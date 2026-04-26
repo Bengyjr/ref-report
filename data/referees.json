@@ -1,0 +1,1326 @@
+{
+  "seasons": [
+    "2025/26",
+    "2024/25",
+    "2023/24",
+    "2022/23"
+  ],
+  "lastUpdated": "2026-04-24T13:35:06.890Z",
+  "referees": [
+    {
+      "id": 1,
+      "name": "Michael Oliver",
+      "image": "https://resources.premierleague.com/premierleague/photos/players/110x140/Photo-Missing.png",
+      "stats": {
+        "2025/26": {
+          "games": 25,
+          "yellowCards": 78,
+          "redCards": 3,
+          "penalties": 10,
+          "fouls": 575,
+          "yellowsPerGame": 3.1,
+          "redsPerGame": 0.13,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 23,
+          "homeWinRate": 32,
+          "awayWinRate": 44
+        },
+        "2024/25": {
+          "games": 28,
+          "yellowCards": 89,
+          "redCards": 4,
+          "penalties": 11,
+          "fouls": 672,
+          "yellowsPerGame": 3.18,
+          "redsPerGame": 0.14,
+          "penaltiesPerGame": 0.39,
+          "foulsPerGame": 24,
+          "homeWinRate": 48,
+          "awayWinRate": 34
+        },
+        "2023/24": {
+          "games": 32,
+          "yellowCards": 101,
+          "redCards": 6,
+          "penalties": 14,
+          "fouls": 742,
+          "yellowsPerGame": 3.16,
+          "redsPerGame": 0.19,
+          "penaltiesPerGame": 0.44,
+          "foulsPerGame": 23.2,
+          "homeWinRate": 50,
+          "awayWinRate": 31
+        },
+        "2022/23": {
+          "games": 30,
+          "yellowCards": 95,
+          "redCards": 5,
+          "penalties": 12,
+          "fouls": 710,
+          "yellowsPerGame": 3.17,
+          "redsPerGame": 0.17,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 23.7,
+          "homeWinRate": 47,
+          "awayWinRate": 33
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 6,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Chelsea": {
+          "games": 5,
+          "yellows": 18,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Liverpool": {
+          "games": 7,
+          "yellows": 19,
+          "reds": 0,
+          "penalties": 3,
+          "homeGames": 4,
+          "awayGames": 3
+        },
+        "Man City": {
+          "games": 6,
+          "yellows": 12,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Man Utd": {
+          "games": 5,
+          "yellows": 16,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Tottenham": {
+          "games": 6,
+          "yellows": 17,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Newcastle": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 5,
+          "yellows": 15,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Anthony Taylor",
+      "stats": {
+        "2025/26": {
+          "games": 26,
+          "yellowCards": 107,
+          "redCards": 8,
+          "penalties": 8,
+          "fouls": 572,
+          "yellowsPerGame": 4.11,
+          "redsPerGame": 0.32,
+          "penaltiesPerGame": 0.32,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 31
+        },
+        "2024/25": {
+          "games": 26,
+          "yellowCards": 104,
+          "redCards": 7,
+          "penalties": 8,
+          "fouls": 598,
+          "yellowsPerGame": 4,
+          "redsPerGame": 0.27,
+          "penaltiesPerGame": 0.31,
+          "foulsPerGame": 23,
+          "homeWinRate": 42,
+          "awayWinRate": 38
+        },
+        "2023/24": {
+          "games": 30,
+          "yellowCards": 118,
+          "redCards": 9,
+          "penalties": 10,
+          "fouls": 654,
+          "yellowsPerGame": 3.93,
+          "redsPerGame": 0.3,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 21.8,
+          "homeWinRate": 40,
+          "awayWinRate": 37
+        },
+        "2022/23": {
+          "games": 33,
+          "yellowCards": 122,
+          "redCards": 8,
+          "penalties": 9,
+          "fouls": 701,
+          "yellowsPerGame": 3.7,
+          "redsPerGame": 0.24,
+          "penaltiesPerGame": 0.27,
+          "foulsPerGame": 21.2,
+          "homeWinRate": 45,
+          "awayWinRate": 36
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 5,
+          "yellows": 22,
+          "reds": 2,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Chelsea": {
+          "games": 6,
+          "yellows": 24,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Liverpool": {
+          "games": 5,
+          "yellows": 16,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Man City": {
+          "games": 7,
+          "yellows": 25,
+          "reds": 2,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 4
+        },
+        "Man Utd": {
+          "games": 6,
+          "yellows": 23,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Tottenham": {
+          "games": 5,
+          "yellows": 20,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Newcastle": {
+          "games": 4,
+          "yellows": 18,
+          "reds": 1,
+          "penalties": 0,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 5,
+          "yellows": 19,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Stuart Attwell",
+      "stats": {
+        "2025/26": {
+          "games": 21,
+          "yellowCards": 60,
+          "redCards": 2,
+          "penalties": 12,
+          "fouls": 462,
+          "yellowsPerGame": 2.88,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.58,
+          "foulsPerGame": 22,
+          "homeWinRate": 29,
+          "awayWinRate": 33
+        },
+        "2024/25": {
+          "games": 24,
+          "yellowCards": 72,
+          "redCards": 2,
+          "penalties": 13,
+          "fouls": 552,
+          "yellowsPerGame": 3,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.54,
+          "foulsPerGame": 23,
+          "homeWinRate": 50,
+          "awayWinRate": 29
+        },
+        "2023/24": {
+          "games": 27,
+          "yellowCards": 80,
+          "redCards": 3,
+          "penalties": 15,
+          "fouls": 594,
+          "yellowsPerGame": 2.96,
+          "redsPerGame": 0.11,
+          "penaltiesPerGame": 0.56,
+          "foulsPerGame": 22,
+          "homeWinRate": 52,
+          "awayWinRate": 30
+        },
+        "2022/23": {
+          "games": 25,
+          "yellowCards": 74,
+          "redCards": 2,
+          "penalties": 12,
+          "fouls": 560,
+          "yellowsPerGame": 2.96,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.48,
+          "foulsPerGame": 22.4,
+          "homeWinRate": 48,
+          "awayWinRate": 32
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 5,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 3,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Chelsea": {
+          "games": 4,
+          "yellows": 12,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Liverpool": {
+          "games": 6,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 4,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Man City": {
+          "games": 5,
+          "yellows": 10,
+          "reds": 0,
+          "penalties": 3,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Man Utd": {
+          "games": 4,
+          "yellows": 13,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Tottenham": {
+          "games": 5,
+          "yellows": 12,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Newcastle": {
+          "games": 4,
+          "yellows": 9,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Paul Tierney",
+      "stats": {
+        "2025/26": {
+          "games": 9,
+          "yellowCards": 35,
+          "redCards": 2,
+          "penalties": 2,
+          "fouls": 216,
+          "yellowsPerGame": 3.89,
+          "redsPerGame": 0.22,
+          "penaltiesPerGame": 0.26,
+          "foulsPerGame": 24,
+          "homeWinRate": 56,
+          "awayWinRate": 22
+        },
+        "2024/25": {
+          "games": 25,
+          "yellowCards": 98,
+          "redCards": 5,
+          "penalties": 7,
+          "fouls": 625,
+          "yellowsPerGame": 3.92,
+          "redsPerGame": 0.2,
+          "penaltiesPerGame": 0.28,
+          "foulsPerGame": 25,
+          "homeWinRate": 44,
+          "awayWinRate": 36
+        },
+        "2023/24": {
+          "games": 29,
+          "yellowCards": 110,
+          "redCards": 6,
+          "penalties": 8,
+          "fouls": 710,
+          "yellowsPerGame": 3.79,
+          "redsPerGame": 0.21,
+          "penaltiesPerGame": 0.28,
+          "foulsPerGame": 24.5,
+          "homeWinRate": 45,
+          "awayWinRate": 34
+        },
+        "2022/23": {
+          "games": 31,
+          "yellowCards": 115,
+          "redCards": 7,
+          "penalties": 9,
+          "fouls": 730,
+          "yellowsPerGame": 3.71,
+          "redsPerGame": 0.23,
+          "penaltiesPerGame": 0.29,
+          "foulsPerGame": 23.5,
+          "homeWinRate": 42,
+          "awayWinRate": 35
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 6,
+          "yellows": 20,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Chelsea": {
+          "games": 5,
+          "yellows": 21,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Liverpool": {
+          "games": 4,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Man City": {
+          "games": 5,
+          "yellows": 16,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Man Utd": {
+          "games": 6,
+          "yellows": 25,
+          "reds": 2,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Tottenham": {
+          "games": 5,
+          "yellows": 19,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Newcastle": {
+          "games": 4,
+          "yellows": 15,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 4,
+          "yellows": 16,
+          "reds": 1,
+          "penalties": 0,
+          "homeGames": 2,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Chris Kavanagh",
+      "stats": {
+        "2025/26": {
+          "games": 25,
+          "yellowCards": 88,
+          "redCards": 3,
+          "penalties": 10,
+          "fouls": 575,
+          "yellowsPerGame": 3.52,
+          "redsPerGame": 0.12,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 23,
+          "homeWinRate": 44,
+          "awayWinRate": 32
+        },
+        "2024/25": {
+          "games": 23,
+          "yellowCards": 82,
+          "redCards": 3,
+          "penalties": 9,
+          "fouls": 541,
+          "yellowsPerGame": 3.57,
+          "redsPerGame": 0.13,
+          "penaltiesPerGame": 0.39,
+          "foulsPerGame": 23.5,
+          "homeWinRate": 47,
+          "awayWinRate": 35
+        },
+        "2023/24": {
+          "games": 28,
+          "yellowCards": 96,
+          "redCards": 4,
+          "penalties": 11,
+          "fouls": 630,
+          "yellowsPerGame": 3.43,
+          "redsPerGame": 0.14,
+          "penaltiesPerGame": 0.39,
+          "foulsPerGame": 22.5,
+          "homeWinRate": 46,
+          "awayWinRate": 36
+        },
+        "2022/23": {
+          "games": 26,
+          "yellowCards": 88,
+          "redCards": 4,
+          "penalties": 10,
+          "fouls": 598,
+          "yellowsPerGame": 3.38,
+          "redsPerGame": 0.15,
+          "penaltiesPerGame": 0.38,
+          "foulsPerGame": 23,
+          "homeWinRate": 46,
+          "awayWinRate": 35
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 5,
+          "yellows": 15,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Chelsea": {
+          "games": 5,
+          "yellows": 18,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Liverpool": {
+          "games": 4,
+          "yellows": 12,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Man City": {
+          "games": 6,
+          "yellows": 16,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 3
+        },
+        "Man Utd": {
+          "games": 5,
+          "yellows": 17,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Tottenham": {
+          "games": 4,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Newcastle": {
+          "games": 5,
+          "yellows": 16,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 4,
+          "yellows": 13,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Andy Madley",
+      "stats": {
+        "2025/26": {
+          "games": 18,
+          "yellowCards": 52,
+          "redCards": 1,
+          "penalties": 8,
+          "fouls": 396,
+          "yellowsPerGame": 2.88,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.46,
+          "foulsPerGame": 22,
+          "homeWinRate": 33,
+          "awayWinRate": 44
+        },
+        "2024/25": {
+          "games": 22,
+          "yellowCards": 66,
+          "redCards": 2,
+          "penalties": 10,
+          "fouls": 506,
+          "yellowsPerGame": 3,
+          "redsPerGame": 0.09,
+          "penaltiesPerGame": 0.45,
+          "foulsPerGame": 23,
+          "homeWinRate": 50,
+          "awayWinRate": 32
+        },
+        "2023/24": {
+          "games": 26,
+          "yellowCards": 75,
+          "redCards": 3,
+          "penalties": 12,
+          "fouls": 572,
+          "yellowsPerGame": 2.88,
+          "redsPerGame": 0.12,
+          "penaltiesPerGame": 0.46,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 31
+        },
+        "2022/23": {
+          "games": 24,
+          "yellowCards": 68,
+          "redCards": 2,
+          "penalties": 11,
+          "fouls": 528,
+          "yellowsPerGame": 2.83,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.46,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 33
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 4,
+          "yellows": 10,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Chelsea": {
+          "games": 5,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Liverpool": {
+          "games": 5,
+          "yellows": 13,
+          "reds": 0,
+          "penalties": 3,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Man City": {
+          "games": 4,
+          "yellows": 9,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Man Utd": {
+          "games": 4,
+          "yellows": 12,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Tottenham": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Newcastle": {
+          "games": 5,
+          "yellows": 13,
+          "reds": 1,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 3
+        },
+        "Aston Villa": {
+          "games": 5,
+          "yellows": 14,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Robert Jones",
+      "stats": {
+        "2025/26": {
+          "games": 16,
+          "yellowCards": 56,
+          "redCards": 4,
+          "penalties": 4,
+          "fouls": 352,
+          "yellowsPerGame": 3.48,
+          "redsPerGame": 0.22,
+          "penaltiesPerGame": 0.26,
+          "foulsPerGame": 22,
+          "homeWinRate": 56,
+          "awayWinRate": 25
+        },
+        "2024/25": {
+          "games": 21,
+          "yellowCards": 75,
+          "redCards": 4,
+          "penalties": 6,
+          "fouls": 483,
+          "yellowsPerGame": 3.57,
+          "redsPerGame": 0.19,
+          "penaltiesPerGame": 0.29,
+          "foulsPerGame": 23,
+          "homeWinRate": 43,
+          "awayWinRate": 38
+        },
+        "2023/24": {
+          "games": 25,
+          "yellowCards": 87,
+          "redCards": 5,
+          "penalties": 7,
+          "fouls": 550,
+          "yellowsPerGame": 3.48,
+          "redsPerGame": 0.2,
+          "penaltiesPerGame": 0.28,
+          "foulsPerGame": 22,
+          "homeWinRate": 44,
+          "awayWinRate": 36
+        },
+        "2022/23": {
+          "games": 23,
+          "yellowCards": 80,
+          "redCards": 4,
+          "penalties": 6,
+          "fouls": 506,
+          "yellowsPerGame": 3.48,
+          "redsPerGame": 0.17,
+          "penaltiesPerGame": 0.26,
+          "foulsPerGame": 22,
+          "homeWinRate": 43,
+          "awayWinRate": 39
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 4,
+          "yellows": 13,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Chelsea": {
+          "games": 4,
+          "yellows": 15,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Liverpool": {
+          "games": 5,
+          "yellows": 16,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 3,
+          "awayGames": 2
+        },
+        "Man City": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Man Utd": {
+          "games": 4,
+          "yellows": 14,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Tottenham": {
+          "games": 4,
+          "yellows": 13,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Newcastle": {
+          "games": 3,
+          "yellows": 10,
+          "reds": 0,
+          "penalties": 0,
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        "Aston Villa": {
+          "games": 3,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 1,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Jarrod Gillett",
+      "stats": {
+        "2025/26": {
+          "games": 41,
+          "yellowCards": 62,
+          "redCards": 2,
+          "penalties": 9,
+          "fouls": 484,
+          "yellowsPerGame": 2.82,
+          "redsPerGame": 0.09,
+          "penaltiesPerGame": 0.41,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 27
+        },
+        "2024/25": {
+          "games": 20,
+          "yellowCards": 58,
+          "redCards": 2,
+          "penalties": 8,
+          "fouls": 460,
+          "yellowsPerGame": 2.9,
+          "redsPerGame": 0.1,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 23,
+          "homeWinRate": 50,
+          "awayWinRate": 30
+        },
+        "2023/24": {
+          "games": 24,
+          "yellowCards": 67,
+          "redCards": 3,
+          "penalties": 10,
+          "fouls": 528,
+          "yellowsPerGame": 2.79,
+          "redsPerGame": 0.13,
+          "penaltiesPerGame": 0.42,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 29
+        },
+        "2022/23": {
+          "games": 18,
+          "yellowCards": 52,
+          "redCards": 2,
+          "penalties": 8,
+          "fouls": 396,
+          "yellowsPerGame": 2.89,
+          "redsPerGame": 0.11,
+          "penaltiesPerGame": 0.44,
+          "foulsPerGame": 22,
+          "homeWinRate": 50,
+          "awayWinRate": 28
+        }
+      },
+      "teamStats": {
+        "Arsenal": {
+          "games": 4,
+          "yellows": 9,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Chelsea": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Liverpool": {
+          "games": 3,
+          "yellows": 8,
+          "reds": 0,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 1
+        },
+        "Man City": {
+          "games": 4,
+          "yellows": 8,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Man Utd": {
+          "games": 3,
+          "yellows": 10,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 1,
+          "awayGames": 2
+        },
+        "Tottenham": {
+          "games": 4,
+          "yellows": 11,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Newcastle": {
+          "games": 4,
+          "yellows": 9,
+          "reds": 1,
+          "penalties": 1,
+          "homeGames": 2,
+          "awayGames": 2
+        },
+        "Aston Villa": {
+          "games": 4,
+          "yellows": 10,
+          "reds": 0,
+          "penalties": 2,
+          "homeGames": 2,
+          "awayGames": 2
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Craig Pawson",
+      "stats": {
+        "2025/26": {
+          "games": 18,
+          "yellowCards": 62,
+          "redCards": 3,
+          "penalties": 6,
+          "fouls": 414,
+          "yellowsPerGame": 3.45,
+          "redsPerGame": 0.15,
+          "penaltiesPerGame": 0.35,
+          "foulsPerGame": 23,
+          "homeWinRate": 33,
+          "awayWinRate": 39
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 10,
+      "name": "Sam Barrott",
+      "stats": {
+        "2025/26": {
+          "games": 20,
+          "yellowCards": 64,
+          "redCards": 2,
+          "penalties": 7,
+          "fouls": 450,
+          "yellowsPerGame": 3.2,
+          "redsPerGame": 0.1,
+          "penaltiesPerGame": 0.35,
+          "foulsPerGame": 22.5,
+          "homeWinRate": 40,
+          "awayWinRate": 20
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 12,
+      "name": "Peter Bankes",
+      "stats": {
+        "2025/26": {
+          "games": 23,
+          "yellowCards": 76,
+          "redCards": 3,
+          "penalties": 8,
+          "fouls": 518,
+          "yellowsPerGame": 3.3,
+          "redsPerGame": 0.13,
+          "penaltiesPerGame": 0.35,
+          "foulsPerGame": 22.5,
+          "homeWinRate": 61,
+          "awayWinRate": 22
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 13,
+      "name": "Darren England",
+      "stats": {
+        "2025/26": {
+          "games": 20,
+          "yellowCards": 62,
+          "redCards": 2,
+          "penalties": 8,
+          "fouls": 440,
+          "yellowsPerGame": 3.1,
+          "redsPerGame": 0.1,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 22,
+          "homeWinRate": 45,
+          "awayWinRate": 30
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 14,
+      "name": "Simon Hooper",
+      "stats": {
+        "2025/26": {
+          "games": 15,
+          "yellowCards": 51,
+          "redCards": 2,
+          "penalties": 5,
+          "fouls": 345,
+          "yellowsPerGame": 3.4,
+          "redsPerGame": 0.13,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 23,
+          "homeWinRate": 33,
+          "awayWinRate": 33
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 15,
+      "name": "Thomas Bramall",
+      "stats": {
+        "2025/26": {
+          "games": 19,
+          "yellowCards": 58,
+          "redCards": 2,
+          "penalties": 7,
+          "fouls": 418,
+          "yellowsPerGame": 3.05,
+          "redsPerGame": 0.11,
+          "penaltiesPerGame": 0.37,
+          "foulsPerGame": 22,
+          "homeWinRate": 37,
+          "awayWinRate": 21
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 16,
+      "name": "Tony Harrington",
+      "stats": {
+        "2025/26": {
+          "games": 12,
+          "yellowCards": 39,
+          "redCards": 1,
+          "penalties": 4,
+          "fouls": 264,
+          "yellowsPerGame": 3.25,
+          "redsPerGame": 0.08,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 22,
+          "homeWinRate": 33,
+          "awayWinRate": 42
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 17,
+      "name": "Michael Salisbury",
+      "stats": {
+        "2025/26": {
+          "games": 12,
+          "yellowCards": 42,
+          "redCards": 2,
+          "penalties": 4,
+          "fouls": 276,
+          "yellowsPerGame": 3.5,
+          "redsPerGame": 0.17,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 23,
+          "homeWinRate": 42,
+          "awayWinRate": 17
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 18,
+      "name": "John Brooks",
+      "stats": {
+        "2025/26": {
+          "games": 9,
+          "yellowCards": 28,
+          "redCards": 1,
+          "penalties": 3,
+          "fouls": 198,
+          "yellowsPerGame": 3.11,
+          "redsPerGame": 0.11,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 22,
+          "homeWinRate": 78,
+          "awayWinRate": 11
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 19,
+      "name": "Andrew Kitchen",
+      "stats": {
+        "2025/26": {
+          "games": 3,
+          "yellowCards": 9,
+          "redCards": 0,
+          "penalties": 1,
+          "fouls": 66,
+          "yellowsPerGame": 3,
+          "redsPerGame": 0,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 22,
+          "homeWinRate": 67,
+          "awayWinRate": 0
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 20,
+      "name": "Tim Robinson",
+      "stats": {
+        "2025/26": {
+          "games": 10,
+          "yellowCards": 32,
+          "redCards": 1,
+          "penalties": 3,
+          "fouls": 220,
+          "yellowsPerGame": 3.2,
+          "redsPerGame": 0.1,
+          "penaltiesPerGame": 0.3,
+          "foulsPerGame": 22,
+          "homeWinRate": 60,
+          "awayWinRate": 20
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 21,
+      "name": "Thomas Kirk",
+      "stats": {
+        "2025/26": {
+          "games": 5,
+          "yellowCards": 15,
+          "redCards": 1,
+          "penalties": 2,
+          "fouls": 110,
+          "yellowsPerGame": 3,
+          "redsPerGame": 0.2,
+          "penaltiesPerGame": 0.4,
+          "foulsPerGame": 22,
+          "homeWinRate": 40,
+          "awayWinRate": 40
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 22,
+      "name": "Matt Donohue",
+      "stats": {
+        "2025/26": {
+          "games": 3,
+          "yellowCards": 9,
+          "redCards": 0,
+          "penalties": 1,
+          "fouls": 66,
+          "yellowsPerGame": 3,
+          "redsPerGame": 0,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 22,
+          "homeWinRate": 33,
+          "awayWinRate": 67
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 23,
+      "name": "Farai Hallam",
+      "stats": {
+        "2025/26": {
+          "games": 3,
+          "yellowCards": 8,
+          "redCards": 0,
+          "penalties": 1,
+          "fouls": 63,
+          "yellowsPerGame": 2.67,
+          "redsPerGame": 0,
+          "penaltiesPerGame": 0.33,
+          "foulsPerGame": 21,
+          "homeWinRate": 33,
+          "awayWinRate": 33
+        }
+      },
+      "teamStats": {}
+    },
+    {
+      "id": 23,
+      "name": "Jarred Gillett",
+      "stats": {
+        "2025/26": {
+          "games": 19,
+          "yellowCards": 0,
+          "redCards": 0,
+          "penalties": 0,
+          "fouls": 0,
+          "yellowsPerGame": 0,
+          "redsPerGame": 0,
+          "penaltiesPerGame": 0,
+          "foulsPerGame": 0,
+          "homeWinRate": 16,
+          "awayWinRate": 53
+        }
+      },
+      "teamStats": {}
+    }
+  ],
+  "teams": [
+    "Arsenal",
+    "Aston Villa",
+    "Bournemouth",
+    "Brentford",
+    "Brighton",
+    "Burnley",
+    "Chelsea",
+    "Crystal Palace",
+    "Everton",
+    "Fulham",
+    "Leeds United",
+    "Liverpool",
+    "Man City",
+    "Man Utd",
+    "Newcastle",
+    "Nottm Forest",
+    "Sunderland",
+    "Tottenham",
+    "West Ham",
+    "Wolves"
+  ]
+}

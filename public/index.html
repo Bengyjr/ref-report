@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ref Report — EPL Referee Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9646;</span>
+        <span class="logo-text">Ref<strong>Report</strong></span>
+      </div>
+      <nav class="tab-nav">
+        <button class="tab-btn active" data-view="overview">Overview</button>
+        <button class="tab-btn" data-view="fixtures">Fixtures</button>
+        <button class="tab-btn" data-view="discipline">Discipline</button>
+        <button class="tab-btn" data-view="team">By Team</button>
+        <button class="tab-btn" data-view="referee">Referee Detail</button>
+      </nav>
+      <div class="season-selector">
+        <select id="seasonSelect"></select>
+      </div>
+      <div class="live-status" id="liveStatus"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- OVERVIEW VIEW -->
+    <section id="view-overview" class="view active">
+      <div class="view-header">
+        <h1>Referee Tendencies <span class="season-badge" id="overviewSeasonBadge"></span></h1>
+        <p class="subtitle">Compare booking rates, penalty decisions, and discipline across all EPL referees.</p>
+      </div>
+
+      <div class="stat-cards" id="leagueAverages"></div>
+
+      <div class="sort-bar">
+        <span class="sort-label">Sort by:</span>
+        <button class="sort-btn active" data-sort="yellowsPerGame">Yellows/Game</button>
+        <button class="sort-btn" data-sort="redsPerGame">Reds/Game</button>
+        <button class="sort-btn" data-sort="penaltiesPerGame">Penalties/Game</button>
+        <button class="sort-btn" data-sort="foulsPerGame">Fouls/Game</button>
+      </div>
+
+      <div class="table-wrap">
+        <table id="refTable">
+          <thead>
+            <tr>
+              <th>Referee</th>
+              <th>Games</th>
+              <th class="highlight">Yellows/G</th>
+              <th>Reds/G</th>
+              <th>Pens/G</th>
+              <th>Fouls/G</th>
+              <th>Home W%</th>
+              <th>Away W%</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="refTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FIXTURES VIEW -->
+    <section id="view-fixtures" class="view">
+      <div class="view-header">
+        <h1>EPL Fixtures <span class="season-badge" id="fixturesSeasonBadge"></span></h1>
+        <p class="subtitle">Match fixtures with assigned referees, kick-off times, and live scorelines.</p>
+      </div>
+      <div id="fixturesLoading" class="fixtures-loading">Loading fixtures...</div>
+      <div id="fixturesContainer"></div>
+    </section>
+
+    <!-- DISCIPLINE VIEW -->
+    <section id="view-discipline" class="view">
+      <div class="view-header">
+        <h1>Discipline & VAR <span class="season-badge">2025/26</span></h1>
+        <p class="subtitle">Yellow card leaders, team penalty counts, and VAR impact across the season.</p>
+      </div>
+
+      <div class="disc-tabs">
+        <button class="disc-tab active" data-disc="yellows">🟨 Yellow Card Kings</button>
+        <button class="disc-tab" data-disc="penalties">⚽ Penalty Table</button>
+        <button class="disc-tab" data-disc="var">📺 VAR Impact</button>
+      </div>
+
+      <!-- YELLOW CARDS -->
+      <div id="disc-yellows" class="disc-panel active">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Player</th>
+                <th>Team</th>
+                <th class="highlight">Yellows</th>
+                <th>Reds</th>
+                <th>Games</th>
+                <th>Y/Game</th>
+              </tr>
+            </thead>
+            <tbody id="yellowsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PENALTIES -->
+      <div id="disc-penalties" class="disc-panel">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Team</th>
+                <th class="highlight">Pens For</th>
+                <th>Pens Against</th>
+                <th>Scored</th>
+                <th>Missed</th>
+                <th>Net</th>
+              </tr>
+            </thead>
+            <tbody id="penaltiesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- VAR IMPACT -->
+      <div id="disc-var" class="disc-panel">
+        <div class="var-legend">
+          <span class="var-for-badge">▲ Errors For</span>
+          <span class="var-against-badge">▼ Errors Against</span>
+          <span style="color:var(--text3);font-size:12px">Source: Squawka / KMI Panel · 2025/26</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Team</th>
+                <th>Errors For</th>
+                <th>Errors Against</th>
+                <th class="highlight">Net VAR</th>
+                <th>Verdict</th>
+                <th>Notable</th>
+              </tr>
+            </thead>
+            <tbody id="varBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM VIEW -->
+    <section id="view-team" class="view">
+      <div class="view-header">
+        <h1>Team Referee History</h1>
+        <p class="subtitle">See how each referee has treated a specific club — bookings, penalties, and more.</p>
+      </div>
+
+      <div class="team-selector-wrap">
+        <label>Select Club</label>
+        <div class="team-grid" id="teamGrid"></div>
+      </div>
+
+      <div id="teamResults" class="team-results hidden">
+        <h2 id="teamResultsTitle"></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Referee</th>
+                <th>Games</th>
+                <th>Yellows</th>
+                <th>Reds</th>
+                <th>Penalties</th>
+                <th>Home</th>
+                <th>Away</th>
+                <th>Y/Game</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="teamTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFEREE DETAIL VIEW -->
+    <section id="view-referee" class="view">
+      <div class="view-header">
+        <h1>Referee Detail</h1>
+        <p class="subtitle">Deep dive into a single referee's history and tendencies.</p>
+      </div>
+
+      <div class="ref-selector-wrap" id="refCards"></div>
+
+      <div id="refDetail" class="ref-detail hidden">
+        <div class="ref-detail-header">
+          <div class="ref-avatar" id="detailAvatar"></div>
+          <div>
+            <h2 id="detailName"></h2>
+            <div class="detail-season-tabs" id="detailSeasonTabs"></div>
+          </div>
+        </div>
+
+        <div class="detail-stat-grid" id="detailStats"></div>
+
+        <h3 class="section-title">By Club (Current Season)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Club</th>
+                <th>Games</th>
+                <th>Yellows</th>
+                <th>Reds</th>
+                <th>Penalties</th>
+                <th>Y/Game</th>
+              </tr>
+            </thead>
+            <tbody id="detailTeamBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ref Report &mdash; EPL Referee Analytics &mdash; Data updated weekly</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
